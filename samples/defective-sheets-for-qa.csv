@@ -1,0 +1,6 @@
+SheetNumber,SheetName,Discipline,Revision,WidthMm,HeightMm,ProjectNumber,Originator
+A101,Level 01: Core/East Plan,ARC,P02,841,594,PRJ2601,ATN
+A101,Level 01: Core/East Plan,ARC,P02,841,594,PRJ2601,ATN
+M201,HVAC Ductwork * North?,MEP,,863.6,558.8,PRJ2601,MEP
+S301,,STR,0,0,0,PRJ2601,STR
+A901,Site Panorama Banner,XYZ,P01,1500,600,PRJ2601,ATN
