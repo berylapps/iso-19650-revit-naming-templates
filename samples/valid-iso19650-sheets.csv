@@ -1,0 +1,6 @@
+SheetNumber,SheetName,Discipline,Revision,WidthMm,HeightMm,ProjectNumber,Originator
+A101,Ground Floor Plan,ARC,P02,841,594,PRJ2601,ATN
+A102,Level 01 Core Plan,ARC,P03,914.4,609.6,PRJ2601,ATN
+M201,HVAC Ductwork North,MEP,C01,863.6,558.8,PRJ2601,MEP
+S301,Foundation Framing Plan,STR,C02,420,594,PRJ2601,STR
+E401,Main Electrical Riser Diagram,ELC,C01,841,594,PRJ2601,MEP
